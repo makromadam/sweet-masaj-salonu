@@ -27,14 +27,15 @@ export function ServicePrototype({ landingIntent }: ServicePrototypeProps) {
       <div className="grid gap-6 md:grid-cols-[0.85fr_1.15fr] md:items-start">
         <div>
           <p className="mb-3 text-sm font-semibold text-[var(--color-brass)]">
-            Faz 1 hizmet kartı
+            Hizmetlerimizden
           </p>
-          <h2 className="text-balance font-[var(--font-display)] text-3xl font-semibold leading-tight text-[var(--color-primary)] md:text-4xl">
-            Tasarım dili için tek hizmet örneği
+          <h2 className="text-balance font-[family-name:var(--font-display)] text-3xl font-semibold leading-tight text-[var(--color-primary)] md:text-4xl">
+            Masaj, Türk hamamı ve kese köpük
           </h2>
           <p className="text-pretty mt-4 max-w-[54ch] text-base leading-7 text-[var(--color-muted)]">
-            Tam hizmet listesi, fiyat bölümü ve sık sorulan sorular sonraki fazda
-            doğrulanmış bilgilerle genişletilecektir.
+            Salonumuzda sunduğumuz hizmetlerden biri aşağıda. Tüm hizmetler,
+            güncel fiyat ve size uygun saatler için WhatsApp&rsquo;tan yazabilir
+            ya da bizi arayabilirsiniz.
           </p>
         </div>
 
@@ -44,7 +45,7 @@ export function ServicePrototype({ landingIntent }: ServicePrototypeProps) {
               <Sparkles size={20} strokeWidth={1.8} aria-hidden="true" />
             </span>
             <div>
-              <h3 className="font-[var(--font-display)] text-2xl font-semibold leading-tight text-[var(--color-primary)]">
+              <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold leading-tight text-[var(--color-primary)]">
                 {service.name}
               </h3>
               <p className="mt-2 text-base leading-7 text-[var(--color-muted)]">

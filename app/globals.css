@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+/* QA report JSON contains class-like strings (e.g. old font utilities);
+   keep them out of the scanned candidate set so they don't bloat the build. */
+@source not "../artifacts";
+
 :root {
   --color-page: #f6f1e7;
   --color-surface: #fffcf6;

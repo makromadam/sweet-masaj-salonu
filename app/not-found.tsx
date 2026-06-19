@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <main className="mx-auto flex min-h-[100dvh] max-w-2xl flex-col items-start justify-center px-5 py-16 text-[var(--color-ink)]">
       <p className="mb-3 text-sm font-semibold text-[var(--color-brass)]">Sayfa bulunamadı</p>
-      <h1 className="font-[var(--font-display)] text-4xl font-semibold leading-tight text-[var(--color-primary)]">
+      <h1 className="font-[family-name:var(--font-display)] text-4xl font-semibold leading-tight text-[var(--color-primary)]">
         Aradığınız sayfa taşınmış veya mevcut değil.
       </h1>
       <p className="mt-5 max-w-[58ch] text-base leading-7 text-[var(--color-muted)]">

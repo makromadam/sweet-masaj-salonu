@@ -66,7 +66,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="tr" className={`${lora.variable} ${manrope.variable}`}>
-      <body className="font-[var(--font-body)] antialiased">
+      <body className="font-[family-name:var(--font-body)] antialiased">
         <TrackingProvider />
         {children}
       </body>

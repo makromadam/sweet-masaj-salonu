@@ -18,7 +18,7 @@ export function AdsHero({ variant, whatsappHref }: AdsHeroProps) {
             <MapPin size={15} strokeWidth={1.8} aria-hidden="true" />
             {variant.eyebrow}
           </p>
-          <h1 className="text-balance font-[var(--font-display)] text-[clamp(2.15rem,8vw,3.75rem)] font-semibold leading-[1.08] text-[var(--color-primary)] md:text-[clamp(3.4rem,5.2vw,3.9rem)]">
+          <h1 className="text-balance font-[family-name:var(--font-display)] text-[clamp(2.15rem,8vw,3.75rem)] font-semibold leading-[1.08] text-[var(--color-primary)] md:text-[clamp(3.4rem,5.2vw,3.9rem)]">
             {variant.title}
           </h1>
           <p className="text-pretty mt-5 max-w-[58ch] text-base leading-7 text-[var(--color-muted)] md:text-lg md:leading-8">

@@ -14,7 +14,7 @@ export function Header({ landingIntent, whatsappHref }: HeaderProps) {
       <div className="mx-auto flex min-h-16 max-w-[1240px] items-center justify-between gap-4 px-5 md:min-h-[72px] md:px-10 lg:px-14">
         <a
           href="#ana-icerik"
-          className="font-[var(--font-display)] text-xl font-semibold text-[var(--color-primary)] md:text-2xl"
+          className="font-[family-name:var(--font-display)] text-xl font-semibold text-[var(--color-primary)] md:text-2xl"
           aria-label="Sweet Masaj Salonu ana içeriğe git"
         >
           Sweet Masaj Salonu
