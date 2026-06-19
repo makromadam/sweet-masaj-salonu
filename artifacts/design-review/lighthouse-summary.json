@@ -1,0 +1,26 @@
+{
+  "artifacts/design-review/lighthouse-desktop.json": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.7 s",
+    "cls": "0",
+    "tbt": "0 ms",
+    "fcp": "0.3 s",
+    "consoleErrorsScore": 1,
+    "contrastScore": 1
+  },
+  "artifacts/design-review/lighthouse-mobile.json": {
+    "performance": 95,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "2.9 s",
+    "cls": "0",
+    "tbt": "60 ms",
+    "fcp": "0.9 s",
+    "consoleErrorsScore": 1,
+    "contrastScore": 1
+  }
+}

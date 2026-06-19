@@ -1,0 +1,538 @@
+[
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": false,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 375,
+    "h1": "Marmaris'te Masaj, Türk Hamamı ve Sauna",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 827.8499908447266,
+      "height": 763.0499877929688,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 64.80000305175781,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "heroImage": {
+      "bottom": 799.0500335693359,
+      "height": 208.40000915527344,
+      "left": 20.80000114440918,
+      "right": 299.19999504089355,
+      "top": 590.6500244140625,
+      "visibleInViewport": true,
+      "width": 278.3999938964844
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 489.8500061035156,
+          "top": 441.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20i%C3%A7in%20hizmet%2C%20fiyat%20ve%20m%C3%BCsaitlik%20bilgisi%20almak%20istiyorum.%20Uygun%20g%C3%BCn%20ve%20saatleri%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 429.8500061035156,
+          "top": 381.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Müsaitlik Sor"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 844.0000152587891,
+      "height": 72.80000305175781,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 771.2000122070312,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "scrollWidth": 375,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": false,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 375,
+    "h1": "Marmaris'te Masaj İçin Fiyat ve Müsaitlik",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 827.8499908447266,
+      "height": 763.0499877929688,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 64.80000305175781,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "heroImage": {
+      "bottom": 799.0500335693359,
+      "height": 208.40000915527344,
+      "left": 20.80000114440918,
+      "right": 299.19999504089355,
+      "top": 590.6500244140625,
+      "visibleInViewport": true,
+      "width": 278.3999938964844
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 489.8500061035156,
+          "top": 441.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20masaj%20hizmetleri%20hakk%C4%B1nda%20bilgi%20ve%20rezervasyon%20almak%20istiyorum.%20G%C3%BCncel%20fiyatlar%C4%B1%20ve%20uygun%20saatleri%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 429.8500061035156,
+          "top": 381.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Masaj Sor"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 844.0000152587891,
+      "height": 72.80000305175781,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 771.2000122070312,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "scrollWidth": 375,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/?intent=masaj",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": false,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 375,
+    "h1": "Marmaris Türk Hamamı, Kese ve Köpük",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 827.8499908447266,
+      "height": 763.0499877929688,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 64.80000305175781,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "heroImage": {
+      "bottom": 799.0500335693359,
+      "height": 208.40000915527344,
+      "left": 20.80000114440918,
+      "right": 299.19999504089355,
+      "top": 590.6500244140625,
+      "visibleInViewport": true,
+      "width": 278.3999938964844
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 489.8500061035156,
+          "top": 441.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20hamam%20hizmetleri%20hakk%C4%B1nda%20bilgi%20ve%20rezervasyon%20almak%20istiyorum.%20G%C3%BCncel%20fiyatlar%C4%B1%20ve%20uygun%20saatleri%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 429.8500061035156,
+          "top": 381.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Hamam Sor"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 844.0000152587891,
+      "height": 72.80000305175781,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 771.2000122070312,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "scrollWidth": 375,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/?intent=hamam",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": false,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 375,
+    "h1": "Marmaris'te Kese ve Köpük Masajı",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 790.7000274658203,
+      "height": 725.9000244140625,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 64.80000305175781,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "heroImage": {
+      "bottom": 761.9000091552734,
+      "height": 208.40000915527344,
+      "left": 20.80000114440918,
+      "right": 299.19999504089355,
+      "top": 553.5,
+      "visibleInViewport": true,
+      "width": 278.3999938964844
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 452.70001220703125,
+          "top": 404.70001220703125,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20b%C3%BCnyesindeki%20kese%20ve%20k%C3%B6p%C3%BCk%20masaj%C4%B1%20hizmeti%20i%C3%A7in%20bilgi%20ve%20rezervasyon%20almak%20istiyorum.%20G%C3%BCncel%20fiyatlar%C4%B1%20ve%20uygun%20saatleri%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 392.70001220703125,
+          "top": 344.70001220703125,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Bilgi Al"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 844.0000152587891,
+      "height": 72.80000305175781,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 771.2000122070312,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "scrollWidth": 375,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/?intent=kese-kopuk",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": false,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 375,
+    "h1": "Marmaris Masaj ve Hamam Fiyatları",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 790.7000274658203,
+      "height": 725.9000244140625,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 64.80000305175781,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "heroImage": {
+      "bottom": 761.9000091552734,
+      "height": 208.40000915527344,
+      "left": 20.80000114440918,
+      "right": 299.19999504089355,
+      "top": 553.5,
+      "visibleInViewport": true,
+      "width": 278.3999938964844
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 452.70001220703125,
+          "top": 404.70001220703125,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20g%C3%BCncel%20masaj%20ve%20hamam%20hizmetleri%20ile%20fiyatlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.%20Uygun%20saatleri%20de%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 392.70001220703125,
+          "top": 344.70001220703125,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Fiyat Sor"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 844.0000152587891,
+      "height": 72.80000305175781,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 771.2000122070312,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "scrollWidth": 375,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/?intent=fiyat",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": true,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 375,
+    "h1": "Marmaris'te Masaj, Türk Hamamı ve Sauna",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 827.8499908447266,
+      "height": 763.0499877929688,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 64.80000305175781,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "heroImage": {
+      "bottom": 799.0500335693359,
+      "height": 208.40000915527344,
+      "left": 20.80000114440918,
+      "right": 299.19999504089355,
+      "top": 590.6500244140625,
+      "visibleInViewport": true,
+      "width": 278.3999938964844
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 489.8500061035156,
+          "top": 441.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20i%C3%A7in%20hizmet%2C%20fiyat%20ve%20m%C3%BCsaitlik%20bilgisi%20almak%20istiyorum.%20Uygun%20g%C3%BCn%20ve%20saatleri%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 429.8500061035156,
+          "top": 381.8500061035156,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Müsaitlik Sor"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 844.0000152587891,
+      "height": 72.80000305175781,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 771.2000122070312,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "scrollWidth": 375,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/?intent=gecersiz&utm_source=google&gclid=test",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  },
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": false,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 1425,
+    "h1": "Marmaris'te Masaj İçin Fiyat ve Müsaitlik",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 648.5625152587891,
+      "height": 575.7625122070312,
+      "left": 0,
+      "right": 1424.800048828125,
+      "top": 72.80000305175781,
+      "visibleInViewport": true,
+      "width": 1424.800048828125
+    },
+    "heroImage": {
+      "bottom": 548.9375152587891,
+      "height": 376.51251220703125,
+      "left": 773.0375366210938,
+      "right": 1275.6000366210938,
+      "top": 172.4250030517578,
+      "visibleInViewport": true,
+      "width": 502.5625
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 544.5625,
+          "top": 496.5625,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20masaj%20hizmetleri%20hakk%C4%B1nda%20bilgi%20ve%20rezervasyon%20almak%20istiyorum.%20G%C3%BCncel%20fiyatlar%C4%B1%20ve%20uygun%20saatleri%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 544.5625,
+          "top": 496.5625,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Masaj Sor"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "visibleInViewport": false,
+      "width": 0
+    },
+    "scrollWidth": 1425,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/?intent=masaj&utm_source=google&utm_medium=cpc&utm_campaign=marmaris_masaj&gclid=test",
+    "viewport": {
+      "height": 1000,
+      "width": 1440
+    }
+  },
+  {
+    "allPhoneCount": 4,
+    "allWhatsAppCount": 5,
+    "bodyHasGecersiz": false,
+    "bodyHasPlaceholder": false,
+    "canonical": "https://sweetmasajsalonu.com",
+    "clientWidth": 375,
+    "h1": "Marmaris Masaj ve Hamam Fiyatları",
+    "h1Count": 1,
+    "hasHorizontalOverflow": false,
+    "hero": {
+      "bottom": 790.7000274658203,
+      "height": 725.9000244140625,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 64.80000305175781,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "heroImage": {
+      "bottom": 761.9000091552734,
+      "height": 208.40000915527344,
+      "left": 20.80000114440918,
+      "right": 299.19999504089355,
+      "top": 553.5,
+      "visibleInViewport": true,
+      "width": 278.3999938964844
+    },
+    "heroPhone": [
+      {
+        "href": "tel:+905444854840",
+        "rect": {
+          "bottom": 452.70001220703125,
+          "top": 404.70001220703125,
+          "visibleInViewport": true
+        },
+        "text": "Hemen Ara"
+      }
+    ],
+    "heroWhatsApp": [
+      {
+        "href": "https://wa.me/905444854840?text=Merhaba%2C%20Sweet%20Masaj%20Salonu%20g%C3%BCncel%20masaj%20ve%20hamam%20hizmetleri%20ile%20fiyatlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.%20Uygun%20saatleri%20de%20payla%C5%9Fabilir%20misiniz%3F",
+        "rect": {
+          "bottom": 392.70001220703125,
+          "top": 344.70001220703125,
+          "visibleInViewport": true
+        },
+        "text": "WhatsApp'tan Fiyat Sor"
+      }
+    ],
+    "mobileBar": {
+      "bottom": 844.0000152587891,
+      "height": 72.80000305175781,
+      "left": 0,
+      "right": 375.20001220703125,
+      "top": 771.2000122070312,
+      "visibleInViewport": true,
+      "width": 375.20001220703125
+    },
+    "scrollWidth": 375,
+    "title": "Marmaris Masaj Salonu, Hamam ve Sauna | Sweet Masaj",
+    "url": "http://localhost:3001/?intent=fiyat",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  }
+]

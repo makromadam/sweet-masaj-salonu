@@ -1,0 +1,42 @@
+{
+  "invalidVisible": {
+    "clientWidth": 375,
+    "h1": "Marmaris'te Masaj, Türk Hamamı ve Sauna",
+    "hasHorizontalOverflow": false,
+    "heroImageRect": {
+      "bottom": 799.0500335693359,
+      "height": 208.40000915527344,
+      "top": 590.6500244140625,
+      "visible": true
+    },
+    "mobileBarDisplay": "block",
+    "scrollWidth": 375,
+    "url": "http://localhost:3001/?intent=gecersiz&utm_source=google&gclid=test",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "visibleHasGecersiz": false,
+    "visibleHasPlaceholder": false
+  },
+  "smallVisible": {
+    "clientWidth": 345,
+    "h1": "Marmaris Masaj ve Hamam Fiyatları",
+    "hasHorizontalOverflow": false,
+    "heroImageRect": {
+      "bottom": 761.9000091552734,
+      "height": 208.40000915527344,
+      "top": 553.5,
+      "visible": true
+    },
+    "mobileBarDisplay": "block",
+    "scrollWidth": 345,
+    "url": "http://localhost:3001/?intent=fiyat",
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "visibleHasGecersiz": false,
+    "visibleHasPlaceholder": false
+  }
+}
